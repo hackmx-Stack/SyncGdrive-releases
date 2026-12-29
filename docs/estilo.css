@@ -16,3 +16,9 @@ a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
 .boton{display:inline-block;margin:.5rem 0;padding:.65rem 1.1rem;border:1.5px solid var(--acento);border-radius:8px;text-decoration:none;font-weight:600}
 footer{margin-top:3rem;padding-top:1rem;padding-bottom:2.5rem;border-top:1px solid var(--linea);font-size:.95rem}
 footer a{margin-right:1.25rem}
+@font-face{font-family:Selawik;font-weight:300;font-display:swap;src:url(letra/selawkl.woff2) format("woff2")}
+@font-face{font-family:Selawik;font-weight:600;font-display:swap;src:url(letra/selawksb.woff2) format("woff2")}
+@font-face{font-family:Selawik;font-weight:700;font-display:swap;src:url(letra/selawkb.woff2) format("woff2")}
+.marca{--g:#b87708;--s:#7c7b78;font-family:Selawik,"Segoe UI",system-ui,sans-serif;font-size:2.4rem;font-weight:600;letter-spacing:-.02em}
+.marca span{font-weight:300;color:var(--s)}.marca b{font-weight:700;color:var(--g)}
+@media (prefers-color-scheme:dark){.marca{--g:#e0a33a;--s:#a9a8a4}}
